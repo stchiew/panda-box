@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "panda-box-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/pandaBox/PandaBoxWebPart.js",
+          "manifest": "./src/webparts/pandaBox/PandaBoxWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "PandaBoxWebPartStrings": "lib/webparts/pandaBox/loc/{locale}.js"
+  }
+}

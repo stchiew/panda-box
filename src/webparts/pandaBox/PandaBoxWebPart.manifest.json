@@ -1,0 +1,21 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "89f6e19c-6b3a-444e-b139-4db7eb943b40",
+  "alias": "PandaBoxWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "SharePointFullPage"],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70", 
+    "group": { "default": "Advanced" },
+    "title": { "default": "PandaBox" },
+    "description": { "default": "PandaBox message box" },
+    "officeFabricIconFontName": "Chat",
+    "properties": {
+      "description": "Panda Box"
+    }
+  }]
+}
